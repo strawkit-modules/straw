@@ -3,7 +3,7 @@
     "description": "The base straw",
     "type": "library",
     "require-dev": {
-        "phpunit/phpunit": "^8.2"
+        "phpunit/phpunit": "^8.2 || ^12.0"
     },
     "license": "MIT",
     "authors": [
